@@ -1,0 +1,26 @@
+pop_rank_2024,cbsa_code,expected_name_prefix,population_2024
+1,35620,New York-Newark-Jersey City,19940274
+2,31080,Los Angeles-Long Beach-Anaheim,12927614
+3,16980,Chicago-Naperville-Elgin,9408576
+4,19100,Dallas-Fort Worth-Arlington,8344032
+5,26420,Houston-Pasadena-The Woodlands,7796182
+6,33100,Miami-Fort Lauderdale-West Palm Beach,6457988
+7,47900,Washington-Arlington-Alexandria,6436489
+8,12060,Atlanta-Sandy Springs-Roswell,6411149
+9,37980,Philadelphia-Camden-Wilmington,6330422
+10,38060,Phoenix-Mesa-Chandler,5186958
+11,14460,Boston-Cambridge-Newton,5025517
+12,40140,Riverside-San Bernardino-Ontario,4744214
+13,41860,San Francisco-Oakland-Fremont,4648486
+14,19820,Detroit-Warren-Dearborn,4400578
+15,42660,Seattle-Tacoma-Bellevue,4145494
+16,33460,Minneapolis-St. Paul-Bloomington,3757952
+17,45300,Tampa-St. Petersburg-Clearwater,3424560
+18,41740,San Diego-Chula Vista-Carlsbad,3298799
+19,19740,Denver-Aurora-Centennial,3052498
+20,36740,Orlando-Kissimmee-Sanford,2940513
+21,16740,Charlotte-Concord-Gastonia,2883370
+22,12580,Baltimore-Columbia-Towson,2859024
+23,41180,St. Louis,2811927
+24,41700,San Antonio-New Braunfels,2763006
+25,12420,Austin-Round Rock-San Marcos,2550637

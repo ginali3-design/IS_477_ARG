@@ -1,0 +1,350 @@
+{
+  "n_all_metros": 387,
+  "n_focus_metros": 25,
+  "national_medians_all_metros": {
+    "median_annual_wage_usd": 46670.0,
+    "median_gross_rent_monthly_usd": 1183.0,
+    "annual_rent_pct_median_wage": 31.51,
+    "rpp_adjusted_median_wage_usd": 49402.09
+  },
+  "rq1_adjusted_wage": {
+    "focus_top5": [
+      {
+        "metro_name": "San Francisco-Oakland-Fremont, CA",
+        "median_annual_wage_usd": 73960,
+        "rpp_overall_index": 115.613,
+        "rpp_adjusted_median_wage_usd": 63972.04
+      },
+      {
+        "metro_name": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+        "median_annual_wage_usd": 68430,
+        "rpp_overall_index": 108.884,
+        "rpp_adjusted_median_wage_usd": 62846.7
+      },
+      {
+        "metro_name": "Seattle-Tacoma-Bellevue, WA",
+        "median_annual_wage_usd": 67510,
+        "rpp_overall_index": 111.133,
+        "rpp_adjusted_median_wage_usd": 60747.03
+      },
+      {
+        "metro_name": "Boston-Cambridge-Newton, MA-NH",
+        "median_annual_wage_usd": 64620,
+        "rpp_overall_index": 108.266,
+        "rpp_adjusted_median_wage_usd": 59686.33
+      },
+      {
+        "metro_name": "Denver-Aurora-Centennial, CO",
+        "median_annual_wage_usd": 61110,
+        "rpp_overall_index": 105.782,
+        "rpp_adjusted_median_wage_usd": 57769.75
+      }
+    ],
+    "focus_bottom5": [
+      {
+        "metro_name": "Tampa-St. Petersburg-Clearwater, FL",
+        "median_annual_wage_usd": 47720,
+        "rpp_overall_index": 100.89,
+        "rpp_adjusted_median_wage_usd": 47299.04
+      },
+      {
+        "metro_name": "Los Angeles-Long Beach-Anaheim, CA",
+        "median_annual_wage_usd": 53490,
+        "rpp_overall_index": 113.566,
+        "rpp_adjusted_median_wage_usd": 47100.36
+      },
+      {
+        "metro_name": "Riverside-San Bernardino-Ontario, CA",
+        "median_annual_wage_usd": 48240,
+        "rpp_overall_index": 106.442,
+        "rpp_adjusted_median_wage_usd": 45320.46
+      },
+      {
+        "metro_name": "Orlando-Kissimmee-Sanford, FL",
+        "median_annual_wage_usd": 45410,
+        "rpp_overall_index": 101.418,
+        "rpp_adjusted_median_wage_usd": 44775.09
+      },
+      {
+        "metro_name": "Miami-Fort Lauderdale-West Palm Beach, FL",
+        "median_annual_wage_usd": 47920,
+        "rpp_overall_index": 114.155,
+        "rpp_adjusted_median_wage_usd": 41978.01
+      }
+    ],
+    "largest_rank_gains_after_adjustment": [
+      {
+        "metro_name": "St. Louis, MO-IL",
+        "focus_rank_nominal_wage": 20,
+        "focus_rank_adjusted_wage": 10
+      },
+      {
+        "metro_name": "San Antonio-New Braunfels, TX",
+        "focus_rank_nominal_wage": 24,
+        "focus_rank_adjusted_wage": 18
+      },
+      {
+        "metro_name": "Charlotte-Concord-Gastonia, NC-SC",
+        "focus_rank_nominal_wage": 18,
+        "focus_rank_adjusted_wage": 14
+      }
+    ],
+    "largest_rank_losses_after_adjustment": [
+      {
+        "metro_name": "Los Angeles-Long Beach-Anaheim, CA",
+        "focus_rank_nominal_wage": 10,
+        "focus_rank_adjusted_wage": 22
+      },
+      {
+        "metro_name": "Phoenix-Mesa-Chandler, AZ",
+        "focus_rank_nominal_wage": 15,
+        "focus_rank_adjusted_wage": 20
+      },
+      {
+        "metro_name": "Chicago-Naperville-Elgin, IL-IN",
+        "focus_rank_nominal_wage": 13,
+        "focus_rank_adjusted_wage": 16
+      }
+    ],
+    "national_top5": [
+      {
+        "metro_name": "San Jose-Sunnyvale-Santa Clara, CA",
+        "rpp_adjusted_median_wage_usd": 74685.53
+      },
+      {
+        "metro_name": "Rochester, MN",
+        "rpp_adjusted_median_wage_usd": 65205.18
+      },
+      {
+        "metro_name": "Boulder, CO",
+        "rpp_adjusted_median_wage_usd": 64171.78
+      },
+      {
+        "metro_name": "San Francisco-Oakland-Fremont, CA",
+        "rpp_adjusted_median_wage_usd": 63972.04
+      },
+      {
+        "metro_name": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+        "rpp_adjusted_median_wage_usd": 62846.7
+      }
+    ]
+  },
+  "rq2_rent_share": {
+    "focus_lowest5": [
+      {
+        "metro_name": "St. Louis, MO-IL",
+        "median_gross_rent_monthly_usd": 1154,
+        "median_annual_wage_usd": 48290,
+        "annual_rent_pct_median_wage": 28.68,
+        "rent_share_low_pct": 28.11,
+        "rent_share_high_pct": 29.25
+      },
+      {
+        "metro_name": "Detroit-Warren-Dearborn, MI",
+        "median_gross_rent_monthly_usd": 1248,
+        "median_annual_wage_usd": 50740,
+        "annual_rent_pct_median_wage": 29.52,
+        "rent_share_low_pct": 29.09,
+        "rent_share_high_pct": 29.94
+      },
+      {
+        "metro_name": "Minneapolis-St. Paul-Bloomington, MN-WI",
+        "median_gross_rent_monthly_usd": 1444,
+        "median_annual_wage_usd": 57640,
+        "annual_rent_pct_median_wage": 30.06,
+        "rent_share_low_pct": 29.63,
+        "rent_share_high_pct": 30.5
+      },
+      {
+        "metro_name": "Baltimore-Columbia-Towson, MD",
+        "median_gross_rent_monthly_usd": 1633,
+        "median_annual_wage_usd": 57340,
+        "annual_rent_pct_median_wage": 34.18,
+        "rent_share_low_pct": 33.59,
+        "rent_share_high_pct": 34.76
+      },
+      {
+        "metro_name": "Chicago-Naperville-Elgin, IL-IN",
+        "median_gross_rent_monthly_usd": 1469,
+        "median_annual_wage_usd": 51510,
+        "annual_rent_pct_median_wage": 34.22,
+        "rent_share_low_pct": 33.92,
+        "rent_share_high_pct": 34.53
+      }
+    ],
+    "focus_highest5": [
+      {
+        "metro_name": "Los Angeles-Long Beach-Anaheim, CA",
+        "median_gross_rent_monthly_usd": 2114,
+        "median_annual_wage_usd": 53490,
+        "annual_rent_pct_median_wage": 47.43,
+        "rent_share_low_pct": 47.13,
+        "rent_share_high_pct": 47.72
+      },
+      {
+        "metro_name": "San Diego-Chula Vista-Carlsbad, CA",
+        "median_gross_rent_monthly_usd": 2336,
+        "median_annual_wage_usd": 56580,
+        "annual_rent_pct_median_wage": 49.54,
+        "rent_share_low_pct": 49.12,
+        "rent_share_high_pct": 49.97
+      },
+      {
+        "metro_name": "Orlando-Kissimmee-Sanford, FL",
+        "median_gross_rent_monthly_usd": 1877,
+        "median_annual_wage_usd": 45410,
+        "annual_rent_pct_median_wage": 49.6,
+        "rent_share_low_pct": 49.02,
+        "rent_share_high_pct": 50.18
+      },
+      {
+        "metro_name": "Riverside-San Bernardino-Ontario, CA",
+        "median_gross_rent_monthly_usd": 2006,
+        "median_annual_wage_usd": 48240,
+        "annual_rent_pct_median_wage": 49.9,
+        "rent_share_low_pct": 49.15,
+        "rent_share_high_pct": 50.65
+      },
+      {
+        "metro_name": "Miami-Fort Lauderdale-West Palm Beach, FL",
+        "median_gross_rent_monthly_usd": 2083,
+        "median_annual_wage_usd": 47920,
+        "annual_rent_pct_median_wage": 52.16,
+        "rent_share_low_pct": 51.64,
+        "rent_share_high_pct": 52.69
+      }
+    ],
+    "focus_count_above_30pct": 23,
+    "all_count_above_30pct": 225,
+    "national_highest3": [
+      {
+        "metro_name": "Napa, CA",
+        "annual_rent_pct_median_wage": 60.1
+      },
+      {
+        "metro_name": "Hilton Head Island-Bluffton-Port Royal, SC",
+        "annual_rent_pct_median_wage": 56.96
+      },
+      {
+        "metro_name": "Oxnard-Thousand Oaks-Ventura, CA",
+        "annual_rent_pct_median_wage": 55.5
+      }
+    ],
+    "national_lowest3": [
+      {
+        "metro_name": "Johnstown, PA",
+        "annual_rent_pct_median_wage": 20.33
+      },
+      {
+        "metro_name": "Decatur, IL",
+        "annual_rent_pct_median_wage": 21.66
+      },
+      {
+        "metro_name": "Utica-Rome, NY",
+        "annual_rent_pct_median_wage": 22.16
+      }
+    ]
+  },
+  "rq3_relationships_all_metros": {
+    "wage_vs_rent": {
+      "pearson_r": 0.604,
+      "spearman_rho": 0.518,
+      "n": 387
+    },
+    "wage_vs_rpp": {
+      "pearson_r": 0.706,
+      "spearman_rho": 0.685,
+      "n": 387
+    },
+    "wage_vs_adjusted_wage": {
+      "pearson_r": 0.84,
+      "spearman_rho": 0.742,
+      "n": 387
+    },
+    "wage_vs_rent_share": {
+      "pearson_r": 0.13,
+      "spearman_rho": 0.109,
+      "n": 387
+    },
+    "rent_usd_per_month_per_1000_usd_wage": 35.58,
+    "rpp_points_per_1000_usd_wage": 0.779,
+    "elasticity_rent_wrt_wage": 1.206,
+    "elasticity_rpp_wrt_wage": 0.401
+  },
+  "rq3_relationships_focus_metros": {
+    "wage_vs_rent": {
+      "pearson_r": 0.555,
+      "spearman_rho": 0.426,
+      "n": 25
+    },
+    "wage_vs_rpp": {
+      "pearson_r": 0.649,
+      "spearman_rho": 0.601,
+      "n": 25
+    }
+  },
+  "composite_affordability_focus_top5": [
+    {
+      "metro_name": "Minneapolis-St. Paul-Bloomington, MN-WI",
+      "affordability_score": 74.4,
+      "rpp_adjusted_median_wage_usd": 54988.46,
+      "annual_rent_pct_median_wage": 30.06
+    },
+    {
+      "metro_name": "St. Louis, MO-IL",
+      "affordability_score": 65.9,
+      "rpp_adjusted_median_wage_usd": 50784.54,
+      "annual_rent_pct_median_wage": 28.68
+    },
+    {
+      "metro_name": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+      "affordability_score": 63.7,
+      "rpp_adjusted_median_wage_usd": 62846.7,
+      "annual_rent_pct_median_wage": 35.72
+    },
+    {
+      "metro_name": "Baltimore-Columbia-Towson, MD",
+      "affordability_score": 63.3,
+      "rpp_adjusted_median_wage_usd": 54877.64,
+      "annual_rent_pct_median_wage": 34.18
+    },
+    {
+      "metro_name": "Seattle-Tacoma-Bellevue, WA",
+      "affordability_score": 61.5,
+      "rpp_adjusted_median_wage_usd": 60747.03,
+      "annual_rent_pct_median_wage": 36.44
+    }
+  ],
+  "composite_affordability_focus_bottom5": [
+    {
+      "metro_name": "Tampa-St. Petersburg-Clearwater, FL",
+      "affordability_score": 18.0,
+      "rpp_adjusted_median_wage_usd": 47299.04,
+      "annual_rent_pct_median_wage": 44.66
+    },
+    {
+      "metro_name": "Los Angeles-Long Beach-Anaheim, CA",
+      "affordability_score": 15.5,
+      "rpp_adjusted_median_wage_usd": 47100.36,
+      "annual_rent_pct_median_wage": 47.43
+    },
+    {
+      "metro_name": "Riverside-San Bernardino-Ontario, CA",
+      "affordability_score": 8.1,
+      "rpp_adjusted_median_wage_usd": 45320.46,
+      "annual_rent_pct_median_wage": 49.9
+    },
+    {
+      "metro_name": "Orlando-Kissimmee-Sanford, FL",
+      "affordability_score": 7.0,
+      "rpp_adjusted_median_wage_usd": 44775.09,
+      "annual_rent_pct_median_wage": 49.6
+    },
+    {
+      "metro_name": "Miami-Fort Lauderdale-West Palm Beach, FL",
+      "affordability_score": 2.2,
+      "rpp_adjusted_median_wage_usd": 41978.01,
+      "annual_rent_pct_median_wage": 52.16
+    }
+  ]
+}

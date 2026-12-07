@@ -1,0 +1,84 @@
+{
+  "acs_rent": {
+    "raw_rows_read": 394,
+    "rows_dropped": {
+      "column_label_or_non_metro_row": 1
+    },
+    "transformations": {
+      "suffix_removed:Metro Area": 393
+    },
+    "columns_kept": [
+      "cbsa_code",
+      "metro_name_acs",
+      "median_gross_rent_monthly_usd",
+      "rent_moe_usd",
+      "year",
+      "source"
+    ],
+    "raw_columns": [
+      "GEO_ID",
+      "NAME",
+      "B25064_001E",
+      "B25064_001M",
+      ""
+    ],
+    "input_file": "ACSDT1Y2024.B25064_2026-11-16T130343.zip",
+    "rows_kept": 393,
+    "duplicate_cbsa_after_cleaning": 0
+  },
+  "bls_wages": {
+    "raw_rows_read": 150176,
+    "rows_dropped": {
+      "detailed_occupation_or_industry_row": 149783
+    },
+    "transformations": {},
+    "columns_kept": [
+      "cbsa_code",
+      "metro_name_bls",
+      "median_annual_wage_usd",
+      "year",
+      "source"
+    ],
+    "raw_columns": "OEWS MSA_M2024_dl.xlsx (32 columns); A, B, E, H, I, AB read",
+    "input_file": "oesm24ma.zip",
+    "rows_kept": 393,
+    "duplicate_cbsa_after_cleaning": 0
+  },
+  "plaincost_rpp": {
+    "raw_rows_read": 438,
+    "comment_lines_skipped": 4,
+    "rows_dropped": {
+      "state_level_row": 51
+    },
+    "transformations": {
+      "suffix_removed:Metropolitan Statistical Area": 1,
+      "footnote_marker_removed": 2
+    },
+    "columns_kept": [
+      "cbsa_code",
+      "metro_name_plaincost",
+      "rpp_overall_index",
+      "rpp_rents_index",
+      "year",
+      "source"
+    ],
+    "raw_columns": [
+      "geography_type",
+      "geography_id",
+      "name",
+      "state_abbr",
+      "slug",
+      "rpp_all",
+      "rpp_goods",
+      "rpp_services",
+      "rpp_rents",
+      "data_year",
+      "population",
+      "median_income"
+    ],
+    "columns_dropped_reason": "population and median_income are empty for every row; slug and state_abbr duplicate the name; rpp_goods and rpp_services are not used",
+    "input_file": "plaincost_rpp_2024.csv",
+    "rows_kept": 387,
+    "duplicate_cbsa_after_cleaning": 0
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "accuracy": {
+    "checksums_all_verified": true,
+    "checksum_status": {
+      "acs_rent": "OK",
+      "bls_wages": "OK",
+      "plaincost_rpp": "OK"
+    },
+    "plausibility_ranges": {
+      "median_gross_rent_monthly_usd": {
+        "bounds": [
+          300,
+          5000
+        ],
+        "violations": 0,
+        "min": 712.0,
+        "max": 2827.0
+      },
+      "median_annual_wage_usd": {
+        "bounds": [
+          15000,
+          200000
+        ],
+        "violations": 0,
+        "min": 33640.0,
+        "max": 82470.0
+      },
+      "rpp_overall_index": {
+        "bounds": [
+          60,
+          150
+        ],
+        "violations": 0,
+        "min": 83.597,
+        "max": 115.613
+      }
+    },
+    "acs_rent_sampling_precision": {
+      "median_cv_pct": 3.0,
+      "max_cv_pct": 28.05,
+      "metros_cv_over_5pct": 64,
+      "metros_cv_over_10pct": 5,
+      "median_moe_usd": 58.0,
+      "max_moe_usd": 533.0
+    },
+    "cross_source_rent_validation": {
+      "pearson_r": 0.943,
+      "spearman_rho": 0.913,
+      "n": 387
+    },
+    "derived_value_recomputation": {
+      "max_abs_diff_rent_share_pct_points": 0.005,
+      "max_abs_diff_adjusted_wage_usd": 0.005
+    },
+    "statistical_outliers_for_review": {
+      "annual_rent_pct_median_wage": {
+        "iqr_fences": [
+          14.41,
+          49.56
+        ],
+        "count": 14,
+        "metros": [
+          {
+            "cbsa_code": "34900",
+            "metro_name": "Napa, CA",
+            "annual_rent_pct_median_wage": 60.1
+          },
+          {
+            "cbsa_code": "25940",
+            "metro_name": "Hilton Head Island-Bluffton-Port Royal, SC",
+            "annual_rent_pct_median_wage": 56.96
+          },
+          {
+            "cbsa_code": "37100",
+            "metro_name": "Oxnard-Thousand Oaks-Ventura, CA",
+            "annual_rent_pct_median_wage": 55.5
+          },
+          {
+            "cbsa_code": "34940",
+            "metro_name": "Naples-Marco Island, FL",
+            "annual_rent_pct_median_wage": 52.42
+          },
+          {
+            "cbsa_code": "33100",
+            "metro_name": "Miami-Fort Lauderdale-West Palm Beach, FL",
+            "annual_rent_pct_median_wage": 52.16
+          },
+          {
+            "cbsa_code": "42100",
+            "metro_name": "Santa Cruz-Watsonville, CA",
+            "annual_rent_pct_median_wage": 52.14
+          },
+          {
+            "cbsa_code": "41500",
+            "metro_name": "Salinas, CA",
+            "annual_rent_pct_median_wage": 51.47
+          },
+          {
+            "cbsa_code": "42020",
+            "metro_name": "San Luis Obispo-Paso Robles, CA",
+            "annual_rent_pct_median_wage": 50.88
+          },
+          {
+            "cbsa_code": "42200",
+            "metro_name": "Santa Maria-Santa Barbara, CA",
+            "annual_rent_pct_median_wage": 50.35
+          },
+          {
+            "cbsa_code": "39460",
+            "metro_name": "Punta Gorda, FL",
+            "annual_rent_pct_median_wage": 50.17
+          },
+          {
+            "cbsa_code": "35840",
+            "metro_name": "North Port-Bradenton-Sarasota, FL",
+            "annual_rent_pct_median_wage": 50.05
+          },
+          {
+            "cbsa_code": "40140",
+            "metro_name": "Riverside-San Bernardino-Ontario, CA",
+            "annual_rent_pct_median_wage": 49.9
+          },
+          {
+            "cbsa_code": "15980",
+            "metro_name": "Cape Coral-Fort Myers, FL",
+            "annual_rent_pct_median_wage": 49.75
+          },
+          {
+            "cbsa_code": "36740",
+            "metro_name": "Orlando-Kissimmee-Sanford, FL",
+            "annual_rent_pct_median_wage": 49.6
+          }
+        ]
+      },
+      "rpp_adjusted_median_wage_usd": {
+        "iqr_fences": [
+          39187.96,
+          59550.22
+        ],
+        "count": 11,
+        "metros": [
+          {
+            "cbsa_code": "41940",
+            "metro_name": "San Jose-Sunnyvale-Santa Clara, CA",
+            "rpp_adjusted_median_wage_usd": 74685.53
+          },
+          {
+            "cbsa_code": "40340",
+            "metro_name": "Rochester, MN",
+            "rpp_adjusted_median_wage_usd": 65205.18
+          },
+          {
+            "cbsa_code": "14500",
+            "metro_name": "Boulder, CO",
+            "rpp_adjusted_median_wage_usd": 64171.78
+          },
+          {
+            "cbsa_code": "41860",
+            "metro_name": "San Francisco-Oakland-Fremont, CA",
+            "rpp_adjusted_median_wage_usd": 63972.04
+          },
+          {
+            "cbsa_code": "47900",
+            "metro_name": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+            "rpp_adjusted_median_wage_usd": 62846.7
+          },
+          {
+            "cbsa_code": "30500",
+            "metro_name": "Lexington Park, MD",
+            "rpp_adjusted_median_wage_usd": 62495.04
+          },
+          {
+            "cbsa_code": "20500",
+            "metro_name": "Durham-Chapel Hill, NC",
+            "rpp_adjusted_median_wage_usd": 61226.58
+          },
+          {
+            "cbsa_code": "42660",
+            "metro_name": "Seattle-Tacoma-Bellevue, WA",
+            "rpp_adjusted_median_wage_usd": 60747.03
+          },
+          {
+            "cbsa_code": "45940",
+            "metro_name": "Trenton-Princeton, NJ",
+            "rpp_adjusted_median_wage_usd": 60680.36
+          },
+          {
+            "cbsa_code": "14460",
+            "metro_name": "Boston-Cambridge-Newton, MA-NH",
+            "rpp_adjusted_median_wage_usd": 59686.33
+          },
+          {
+            "cbsa_code": "34820",
+            "metro_name": "Myrtle Beach-Conway-North Myrtle Beach, SC",
+            "rpp_adjusted_median_wage_usd": 38988.92
+          }
+        ]
+      }
+    }
+  },
+  "completeness": {
+    "cleaning_log": {
+      "acs_rent": {
+        "raw_rows_read": 394,
+        "rows_kept": 393,
+        "rows_dropped": {
+          "column_label_or_non_metro_row": 1
+        }
+      },
+      "bls_wages": {
+        "raw_rows_read": 150176,
+        "rows_kept": 393,
+        "rows_dropped": {
+          "detailed_occupation_or_industry_row": 149783
+        }
+      },
+      "plaincost_rpp": {
+        "raw_rows_read": 438,
+        "rows_kept": 387,
+        "rows_dropped": {
+          "state_level_row": 51
+        }
+      }
+    },
+    "missing_values_in_cleaned_files": {
+      "rent": {
+        "cbsa_code": 0,
+        "metro_name_acs": 0,
+        "median_gross_rent_monthly_usd": 0,
+        "rent_moe_usd": 0,
+        "year": 0,
+        "source": 0
+      },
+      "wages": {
+        "cbsa_code": 0,
+        "metro_name_bls": 0,
+        "median_annual_wage_usd": 0,
+        "year": 0,
+        "source": 0
+      },
+      "rpp": {
+        "cbsa_code": 0,
+        "metro_name_plaincost": 0,
+        "rpp_overall_index": 0,
+        "rpp_rents_index": 0,
+        "year": 0,
+        "source": 0
+      }
+    },
+    "coverage_of_all_cbsas": {
+      "rent": "393/393",
+      "wages": "393/393",
+      "rpp": "387/393"
+    },
+    "expected_universe_note": "OMB Bulletin 23-01 defines 393 metropolitan statistical areas (387 in the 50 states and DC, 6 in Puerto Rico).",
+    "matched_rows": 387,
+    "match_rate_pct": 98.5,
+    "focus_metros_present": "25/25"
+  },
+  "timeliness": {
+    "year_values_found": {
+      "rent": [
+        2024
+      ],
+      "wages": [
+        2024
+      ],
+      "rpp": [
+        2024
+      ]
+    },
+    "all_sources_2024": true,
+    "data_age_years_at_assessment": 2,
+    "assessed_on": "2026-12-06",
+    "reference_periods": [
+      {
+        "source": "Census ACS 2024 1-year, B25064",
+        "reference_period": "Calendar year 2024 (interviews Jan 1 - Dec 31, 2024)",
+        "released": "2025-09-11",
+        "newer_vintage_available": "2025 ACS 1-year released 2026-10-29"
+      },
+      {
+        "source": "BLS OEWS May 2024",
+        "reference_period": "May 2024 estimate pooled from six semiannual panels (Nov 2021 - May 2024)",
+        "released": "2025-04-02",
+        "newer_vintage_available": "May 2025 OEWS released 2026-05-15"
+      },
+      {
+        "source": "BEA RPP 2024 (via PlainCost)",
+        "reference_period": "Calendar year 2024 price levels",
+        "released": "2026-02-19",
+        "newer_vintage_available": "None at data collection; 2025 RPPs scheduled for 2026-12-10"
+      }
+    ]
+  },
+  "consistency": {
+    "invalid_cbsa_format": {
+      "rent": 0,
+      "wages": 0,
+      "rpp": 0
+    },
+    "duplicate_cbsa": {
+      "rent": 0,
+      "wages": 0,
+      "rpp": 0
+    },
+    "rent_and_wage_code_sets_identical": true,
+    "rpp_codes_subset_of_rent_codes": true,
+    "acs_vs_bls_exact_name_matches_after_cleaning": "391/393",
+    "name_disagreements_after_accent_folding": 0,
+    "units": {
+      "median_gross_rent_monthly_usd": "USD per month",
+      "median_annual_wage_usd": "USD per year",
+      "rpp_overall_index": "index, U.S. = 100"
+    }
+  }
+}

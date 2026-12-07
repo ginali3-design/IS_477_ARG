@@ -10,7 +10,7 @@ IS 477 Final Project, Fall 2026, University of Illinois Urbana-Champaign
 
 ## Summary
 
-Many students finishing college must decide which city to move to. A higher salary in an expensive city can leave a graduate worse off than a smaller offer somewhere cheaper, and rent is usually the largest monthly bill. Our project asks how far a typical paycheck goes in different U.S. metropolitan areas. We set out to answer three research questions:
+After graduating from college, many students face the tough question of deciding what city to move to. They have to consider many factors such as the current job market, salaries in different cities, and how state dependent taxes would affect their gross income. Our project asks how far a typical paycheck goes in different U.S. metropolitan areas. Our goal was to tackle three main research questions:
 
 1. Which major U.S. metropolitan areas offer the highest wages after adjusting for cost of living?
 2. How much of a person's annual wage would go toward rent in different metropolitan areas?

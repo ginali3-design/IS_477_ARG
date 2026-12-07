@@ -1,0 +1,19 @@
+{
+  "join_key": "cbsa_code (5-digit OMB Core Based Statistical Area code)",
+  "join_type": "inner join of rent x wages x rpp",
+  "records_per_source": {
+    "rent": 393,
+    "wages": 393,
+    "rpp": 387
+  },
+  "union_cbsa_count": 393,
+  "matched_cbsa_count": 387,
+  "match_rate_pct_of_union": 98.5,
+  "unmatched_cbsa_count": 6,
+  "missing_by_source": {
+    "rent": 0,
+    "wages": 0,
+    "rpp": 6
+  },
+  "name_disagreements_after_accent_folding": []
+}

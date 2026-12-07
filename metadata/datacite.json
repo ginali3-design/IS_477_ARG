@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "alternateIdentifiers": [
+    {
+      "alternateIdentifier": "https://github.com/ginali3-design/IS_477_ARG",
+      "alternateIdentifierType": "URL"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Li, Gina",
+      "nameType": "Personal",
+      "givenName": "Gina",
+      "familyName": "Li",
+      "affiliation": [
+        {
+          "name": "University of Illinois Urbana-Champaign"
+        }
+      ]
+    },
+    {
+      "name": "Sharma, Aryan",
+      "nameType": "Personal",
+      "givenName": "Aryan",
+      "familyName": "Sharma",
+      "affiliation": [
+        {
+          "name": "University of Illinois Urbana-Champaign"
+        }
+      ]
+    },
+    {
+      "name": "Lewis, Ryan",
+      "nameType": "Personal",
+      "givenName": "Ryan",
+      "familyName": "Lewis",
+      "affiliation": [
+        {
+          "name": "University of Illinois Urbana-Champaign"
+        }
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "title": "Best Cities to Live After College: Comparing Wages, Rent, and Cost of Living Across U.S. Metropolitan Areas"
+    }
+  ],
+  "publisher": {
+    "name": "GitHub"
+  },
+  "publicationYear": "2026",
+  "resourceType": {
+    "resourceTypeGeneral": "Dataset",
+    "resourceType": "Integrated metro-level dataset with workflow"
+  },
+  "subjects": [
+    {
+      "subject": "cost of living"
+    },
+    {
+      "subject": "regional price parities"
+    },
+    {
+      "subject": "median gross rent"
+    },
+    {
+      "subject": "median wage"
+    },
+    {
+      "subject": "affordability"
+    },
+    {
+      "subject": "metropolitan statistical areas"
+    },
+    {
+      "subject": "recent college graduates"
+    },
+    {
+      "subject": "data integration"
+    },
+    {
+      "subject": "reproducibility"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Lewis, Ryan",
+      "nameType": "Personal",
+      "givenName": "Ryan",
+      "familyName": "Lewis",
+      "contributorType": "ContactPerson",
+      "affiliation": [
+        {
+          "name": "University of Illinois Urbana-Champaign"
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "date": "2026-12",
+      "dateType": "Created"
+    },
+    {
+      "date": "2024",
+      "dateType": "Other",
+      "dateInformation": "Reference year of all source data"
+    }
+  ],
+  "language": "en",
+  "relatedIdentifiers": [
+    {
+      "relatedIdentifier": "https://data.census.gov/table/ACSDT1Y2024.B25064",
+      "relatedIdentifierType": "URL",
+      "relationType": "IsDerivedFrom"
+    },
+    {
+      "relatedIdentifier": "https://www.bls.gov/oes/tables.htm",
+      "relatedIdentifierType": "URL",
+      "relationType": "IsDerivedFrom"
+    },
+    {
+      "relatedIdentifier": "https://plaincost.com/data",
+      "relatedIdentifierType": "URL",
+      "relationType": "IsDerivedFrom"
+    },
+    {
+      "relatedIdentifier": "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area",
+      "relatedIdentifierType": "URL",
+      "relationType": "IsDerivedFrom"
+    }
+  ],
+  "formats": [
+    "text/csv",
+    "application/json",
+    "image/png",
+    "text/x-python"
+  ],
+  "version": "1.0",
+  "rightsList": [
+    {
+      "rights": "Creative Commons Attribution 4.0 International (data)",
+      "rightsURI": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsIdentifier": "CC-BY-4.0",
+      "rightsIdentifierScheme": "SPDX"
+    },
+    {
+      "rights": "MIT License (software)",
+      "rightsURI": "https://opensource.org/licenses/MIT",
+      "rightsIdentifier": "MIT",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ],
+  "descriptions": [
+    {
+      "description": "An integrated 2024 dataset of 387 U.S. metropolitan statistical areas that joins median annual wages (BLS Occupational Employment and Wage Statistics, May 2024), median gross rent (Census American Community Survey 2024 1-year, table B25064) and Regional Price Parities (BEA, via PlainCost) on the 5-digit CBSA code, with derived measures of rent as a share of the median wage and cost-of-living-adjusted wages, a data quality assessment, and a reproducible Snakemake workflow from acquisition to figures.",
+      "descriptionType": "Abstract"
+    }
+  ],
+  "geoLocations": [
+    {
+      "geoLocationPlace": "United States (387 metropolitan statistical areas in the 50 states and DC)"
+    }
+  ]
+}

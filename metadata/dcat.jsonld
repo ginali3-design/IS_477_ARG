@@ -1,0 +1,110 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@id": "https://github.com/ginali3-design/IS_477_ARG",
+  "@type": "dcat:Dataset",
+  "dct:title": "Best Cities to Live After College: Comparing Wages, Rent, and Cost of Living Across U.S. Metropolitan Areas",
+  "dct:description": "An integrated 2024 dataset of 387 U.S. metropolitan statistical areas that joins median annual wages (BLS Occupational Employment and Wage Statistics, May 2024), median gross rent (Census American Community Survey 2024 1-year, table B25064) and Regional Price Parities (BEA, via PlainCost) on the 5-digit CBSA code, with derived measures of rent as a share of the median wage and cost-of-living-adjusted wages, a data quality assessment, and a reproducible Snakemake workflow from acquisition to figures.",
+  "dct:identifier": "https://github.com/ginali3-design/IS_477_ARG",
+  "dcat:keyword": [
+    "cost of living",
+    "regional price parities",
+    "median gross rent",
+    "median wage",
+    "affordability",
+    "metropolitan statistical areas",
+    "recent college graduates",
+    "data integration",
+    "reproducibility"
+  ],
+  "dct:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "dcat:contactPoint": {
+    "@type": "vcard:Individual",
+    "vcard:fn": "Ryan Lewis",
+    "vcard:hasURL": {
+      "@id": "https://github.com/ginali3-design/IS_477_ARG/issues"
+    }
+  },
+  "dct:creator": [
+    {
+      "@type": "foaf:Person",
+      "foaf:name": "Gina Li"
+    },
+    {
+      "@type": "foaf:Person",
+      "foaf:name": "Aryan Sharma"
+    },
+    {
+      "@type": "foaf:Person",
+      "foaf:name": "Ryan Lewis"
+    }
+  ],
+  "dct:issued": "2026-12",
+  "dct:temporal": {
+    "@type": "dct:PeriodOfTime",
+    "dcat:startDate": "2024-01-01",
+    "dcat:endDate": "2024-12-31"
+  },
+  "dct:spatial": "United States metropolitan statistical areas",
+  "dct:language": "en",
+  "prov:wasDerivedFrom": [
+    {
+      "@id": "https://data.census.gov/table/ACSDT1Y2024.B25064",
+      "dct:title": "U.S. Census Bureau, ACS 2024 1-year B25064"
+    },
+    {
+      "@id": "https://www.bls.gov/oes/tables.htm",
+      "dct:title": "U.S. Bureau of Labor Statistics, OEWS May 2024"
+    },
+    {
+      "@id": "https://plaincost.com/data",
+      "dct:title": "PlainCost Regional Price Parities extract 2024"
+    },
+    {
+      "@id": "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area",
+      "dct:title": "BEA Regional Price Parities 2024"
+    }
+  ],
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "Integrated metro table (387 rows)",
+      "dcat:downloadURL": {
+        "@id": "https://raw.githubusercontent.com/ginali3-design/IS_477_ARG/main/data/integrated/merged_metros_2024.csv"
+      },
+      "dcat:mediaType": "text/csv",
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "All metros ranked, with derived measures",
+      "dcat:downloadURL": {
+        "@id": "https://raw.githubusercontent.com/ginali3-design/IS_477_ARG/main/results/all_metros_ranked_2024.csv"
+      },
+      "dcat:mediaType": "text/csv",
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:title": "25 largest metros, with derived measures",
+      "dcat:downloadURL": {
+        "@id": "https://raw.githubusercontent.com/ginali3-design/IS_477_ARG/main/results/focus_metros_2024.csv"
+      },
+      "dcat:mediaType": "text/csv",
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    }
+  ]
+}

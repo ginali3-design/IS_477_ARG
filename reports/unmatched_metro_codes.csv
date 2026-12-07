@@ -1,7 +1,7 @@
-cbsa_code,in_rent,in_wages,in_rpp
-10380,1,1,0
-11640,1,1,0
-25020,1,1,0
-32420,1,1,0
-38660,1,1,0
-41980,1,1,0
+cbsa_code,metro_name,in_rent,in_wages,in_rpp,reason
+10380,"Aguadilla, PR",1,1,0,"Puerto Rico metro: BEA Regional Price Parities cover the 50 states and DC only, so PlainCost has no RPP value"
+11640,"Arecibo, PR",1,1,0,"Puerto Rico metro: BEA Regional Price Parities cover the 50 states and DC only, so PlainCost has no RPP value"
+25020,"Guayama, PR",1,1,0,"Puerto Rico metro: BEA Regional Price Parities cover the 50 states and DC only, so PlainCost has no RPP value"
+32420,"Mayagüez, PR",1,1,0,"Puerto Rico metro: BEA Regional Price Parities cover the 50 states and DC only, so PlainCost has no RPP value"
+38660,"Ponce, PR",1,1,0,"Puerto Rico metro: BEA Regional Price Parities cover the 50 states and DC only, so PlainCost has no RPP value"
+41980,"San Juan-Bayamón-Caguas, PR",1,1,0,"Puerto Rico metro: BEA Regional Price Parities cover the 50 states and DC only, so PlainCost has no RPP value"

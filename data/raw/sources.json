@@ -1,0 +1,42 @@
+{
+  "description": "Manifest of the three raw input files. acquire_data.py downloads any missing file from download_urls (tried in order) and verifies every file against its SHA-256 digest.",
+  "sources": [
+    {
+      "id": "acs_rent",
+      "title": "American Community Survey 2024 1-Year Estimates, Table B25064 (Median Gross Rent), all metropolitan statistical areas",
+      "publisher": "U.S. Census Bureau",
+      "filename": "ACSDT1Y2024.B25064_2026-11-16T130343.zip",
+      "landing_page": "https://data.census.gov/table/ACSDT1Y2024.B25064",
+      "download_urls": [
+        "https://raw.githubusercontent.com/ginali3-design/IS_477_ARG/main/data/raw/ACSDT1Y2024.B25064_2026-11-16T130343.zip"
+      ],
+      "license": "Public domain (U.S. federal government work)",
+      "sha256": "40181aa7dcd69d12751907cdfc21ca5e3fa34b77c069a792956e7ab99d78fca8"
+    },
+    {
+      "id": "bls_wages",
+      "title": "Occupational Employment and Wage Statistics (OEWS), May 2024, metropolitan and nonmetropolitan area estimates",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "filename": "oesm24ma.zip",
+      "landing_page": "https://www.bls.gov/oes/tables.htm",
+      "download_urls": [
+        "https://www.bls.gov/oes/special-requests/oesm24ma.zip"
+      ],
+      "license": "Public domain (U.S. federal government work)",
+      "sha256": "7bf915fc47e464983c5b8b8200d63a733ef90275c7af0576b78875e5b04d35d9"
+    },
+    {
+      "id": "plaincost_rpp",
+      "title": "PlainCost Regional Price Parities extract, 2024 (compiled from BEA Regional Price Parities)",
+      "publisher": "PlainCost (source data: U.S. Bureau of Economic Analysis)",
+      "filename": "plaincost_rpp_2024.csv",
+      "landing_page": "https://plaincost.com/data",
+      "original_source": "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area",
+      "download_urls": [
+        "https://raw.githubusercontent.com/ginali3-design/IS_477_ARG/main/data/raw/plaincost_rpp_2024.csv"
+      ],
+      "license": "CC BY 4.0 (attribution to PlainCost and BEA required)",
+      "sha256": "c29051d04037e827ae206df89691fdc2b981cb959d03cf01f5fa4fc806210e82"
+    }
+  ]
+}

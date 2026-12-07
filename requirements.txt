@@ -1,0 +1,6 @@
+# Python 3.11 or newer. Install with:  pip install -r requirements.txt
+# Exact versions of every installed package (pip freeze) are in requirements-lock.txt.
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+snakemake==9.27.2

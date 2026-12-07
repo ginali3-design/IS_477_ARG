@@ -1,0 +1,33 @@
+{
+  "checked_at_utc": "2026-12-07T02:31:27+00:00",
+  "all_verified": true,
+  "files": [
+    {
+      "id": "acs_rent",
+      "file": "data/raw/ACSDT1Y2024.B25064_2026-11-16T130343.zip",
+      "bytes": 11045,
+      "acquired": "already present",
+      "expected_sha256": "40181aa7dcd69d12751907cdfc21ca5e3fa34b77c069a792956e7ab99d78fca8",
+      "actual_sha256": "40181aa7dcd69d12751907cdfc21ca5e3fa34b77c069a792956e7ab99d78fca8",
+      "status": "OK"
+    },
+    {
+      "id": "bls_wages",
+      "file": "data/raw/oesm24ma.zip",
+      "bytes": 40189821,
+      "acquired": "already present",
+      "expected_sha256": "7bf915fc47e464983c5b8b8200d63a733ef90275c7af0576b78875e5b04d35d9",
+      "actual_sha256": "7bf915fc47e464983c5b8b8200d63a733ef90275c7af0576b78875e5b04d35d9",
+      "status": "OK"
+    },
+    {
+      "id": "plaincost_rpp",
+      "file": "data/raw/plaincost_rpp_2024.csv",
+      "bytes": 47061,
+      "acquired": "already present",
+      "expected_sha256": "c29051d04037e827ae206df89691fdc2b981cb959d03cf01f5fa4fc806210e82",
+      "actual_sha256": "c29051d04037e827ae206df89691fdc2b981cb959d03cf01f5fa4fc806210e82",
+      "status": "OK"
+    }
+  ]
+}
